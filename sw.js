@@ -1,4 +1,4 @@
-const CACHE_NAME = "earthdreams-v1";
+const CACHE_NAME = "earthdreams-v4";
 
 self.addEventListener("install", event => {
   event.waitUntil(
